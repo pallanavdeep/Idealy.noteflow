@@ -1,0 +1,148 @@
+import { ProductUpdateItem } from '../types/thinkspace';
+
+export const PRODUCT_UPDATES: ProductUpdateItem[] = [
+  {
+    id: 'upd-voice-chapters',
+    title: 'Smart Voice Chapters',
+    shortDesc: 'Long voice memos automatically break into clean topic cards as you speak.',
+    status: 'new',
+    releaseLabel: 'Released this week',
+    illustration: 'voice',
+    interactiveHint: 'Preview split transcript',
+    cheers: 48,
+    cheered: false,
+  },
+  {
+    id: 'upd-pip-companion',
+    title: 'Meet Pip & Tactile Workspace',
+    shortDesc: 'A playful new studio buddy, rounded ink visuals, and faster one-tap creation.',
+    status: 'new',
+    releaseLabel: 'Just dropped',
+    illustration: 'stickers',
+    interactiveHint: 'Wave hello to Pip',
+    cheers: 92,
+    cheered: true,
+  },
+  {
+    id: 'upd-mindmap-sync',
+    title: 'Visual Idea Branching',
+    shortDesc: 'Turn any single messy note into 3 parallel project directions side by side.',
+    status: 'recently-updated',
+    releaseLabel: 'Updated 3 days ago',
+    illustration: 'mindmap',
+    interactiveHint: 'Test a 3-way branch',
+    cheers: 64,
+    cheered: false,
+  },
+  {
+    id: 'upd-community',
+    title: 'Community',
+    shortDesc: 'Share early concepts, gather peer feedback, and trade creative notes with fellow builders.',
+    status: 'in-development',
+    releaseLabel: 'In progress · Template included',
+    illustration: 'community',
+    interactiveHint: 'Community Template',
+    cheers: 84,
+    cheered: false,
+    templatePreview: {
+      kind: 'community',
+      templateTitle: 'Community Idea Pitch & Feedback Template',
+      templateSubtitle:
+        'A structured layout for sharing an early spark with the community and getting focused peer feedback.',
+      sampleMeta: 'Open Feedback Thread · 4 Prompts · Peer Polls',
+      sections: [
+        {
+          label: 'The Spark (1–2 sentences)',
+          placeholder: 'What are you building or exploring, and why does it excite you right now?',
+        },
+        {
+          label: 'Who It Helps',
+          placeholder: 'Describe the creator, team, or audience facing this everyday friction.',
+        },
+        {
+          label: 'Feedback Needed Most',
+          placeholder: 'Ask one clear question (e.g., onboarding hook, pricing, or workflow clarity).',
+        },
+        {
+          label: 'Open Remix / Collab Prompt',
+          placeholder: 'Invite community members to share examples, edge cases, or inspiration.',
+        },
+      ],
+      noteTitle: 'Community Pitch Template: [Concept Name]',
+      noteBody:
+        'The Spark:\nWrite 1–2 crisp sentences on what you are exploring and why now.\n\nWho It Helps:\nDescribe the audience and the friction they feel today.\n\nFeedback Needed Most:\nAsk one specific question for peers to weigh in on.\n\nOpen Remix Prompt:\nInvite others to drop references, edge cases, or collaboration interest.',
+    },
+  },
+  {
+    id: 'upd-talent-marketplace',
+    title: 'Talent Marketplace',
+    shortDesc: 'Match with vetted designers, engineers, and creative operators using scoped project briefs.',
+    status: 'in-development',
+    releaseLabel: 'In progress · Template included',
+    illustration: 'marketplace',
+    interactiveHint: 'Marketplace Template',
+    cheers: 69,
+    cheered: false,
+    templatePreview: {
+      kind: 'marketplace',
+      templateTitle: 'Talent Marketplace Brief & Collaborator Template',
+      templateSubtitle:
+        'A ready-to-use brief for scoping specialist roles, timelines, and deliverables—or pitching your own craft.',
+      sampleMeta: 'Scoped Project Brief · Role & Timeline · Deliverables',
+      sections: [
+        {
+          label: 'Role & Craft Needed',
+          placeholder: 'e.g., Product Designer · Full-Stack Engineer · Brand Illustrator',
+        },
+        {
+          label: 'Scope & First Milestone',
+          placeholder: 'Define what success looks like in the first 2–4 weeks of collaboration.',
+        },
+        {
+          label: 'Timeline & Working Rhythm',
+          placeholder: 'Target kickoff window · Async updates + weekly studio check-in.',
+        },
+        {
+          label: 'Compensation / Exchange',
+          placeholder: 'Specify sprint budget, hourly range, or co-creator split.',
+        },
+      ],
+      noteTitle: 'Talent Marketplace Brief: [Role / Project]',
+      noteBody:
+        'Role & Craft Needed:\nSpecify the primary discipline and must-have experience.\n\nScope & First Milestone:\nOutline the key deliverable for weeks 1–3.\n\nTimeline & Working Rhythm:\nTarget start date, weekly availability, and async vs. live sync preference.\n\nCompensation / Exchange:\nProject sprint budget, rate range, or collaboration terms.',
+    },
+  },
+  {
+    id: 'upd-template-packs',
+    title: 'Creator Launch Playbooks',
+    shortDesc: 'Ready-made cartoon-illustrated boards for product launches, podcasts, and pitches.',
+    status: 'in-development',
+    releaseLabel: 'In progress · Beta soon',
+    illustration: 'templates',
+    interactiveHint: 'Peek at upcoming templates',
+    cheers: 77,
+    cheered: false,
+  },
+  {
+    id: 'upd-live-huddles',
+    title: 'Co-Creator Live Huddles',
+    shortDesc: 'Sketch ideas together in real time with sticky reactions and shared checklists.',
+    status: 'coming-soon',
+    releaseLabel: 'Next month',
+    illustration: 'collab',
+    interactiveHint: 'Vote for early access',
+    cheers: 115,
+    cheered: false,
+  },
+  {
+    id: 'upd-focus-sound',
+    title: 'Rainforest Focus Audio',
+    shortDesc: 'Ambient studio soundscapes built directly into your writing canvas.',
+    status: 'coming-soon',
+    releaseLabel: 'On the roadmap',
+    illustration: 'focus',
+    interactiveHint: 'Preview ambient loop',
+    cheers: 53,
+    cheered: false,
+  },
+];
